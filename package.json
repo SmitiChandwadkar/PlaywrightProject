@@ -1,0 +1,37 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "playwright": "^1.65.1",
+    "playwright-core": "^1.65.1",
+    "undici-types": "^8.9.0"
+  },
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.0.2"
+  },
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "module": "commonjs",
+    "target": "ES2020",
+    "strict": true,
+    "esModuleInterop": true
+  }
+}

@@ -1,0 +1,21 @@
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjBkYzAwZGYxZTI0ZTMzYTNkNmFiYjgiLCJ1c2VyRW1haWwiOiJtZWVuYXJveUBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjoxMjM0NTY3ODkwLCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzk3MDE1Nzg0LCJleHAiOjE4Mjg1NzMzODR9.mXyxDbSR8vsX1O59XyBDSdbZqkLANZ__BizuFtunxks
+APIResponse: 201 Created
+  Date: Fri, 11 Dec 2026 19:03:04 GMT
+  Server: Apache/2.4.52 (Ubuntu)
+  Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+  X-DNS-Prefetch-Control: off
+  Expect-CT: max-age=0
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=15552000; includeSubDomains
+  X-Download-Options: noopen
+  X-Content-Type-Options: nosniff
+  X-Permitted-Cross-Domain-Policies: none
+  Referrer-Policy: no-referrer
+  X-XSS-Protection: 0
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8
+  Content-Length: 123
+  ETag: W/"7b-iiac/kvyF/p9qCO07ilI82QIjoM"
+  Vary: Accept-Encoding
+  Keep-Alive: timeout=5, max=99
+  Connection: Keep-Alive
