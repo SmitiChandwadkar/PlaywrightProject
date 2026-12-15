@@ -12,7 +12,7 @@ const config = ({
   timeout : 5000,
   },
   reporter : 'html',
-  workers : 3,
+  workers : 2,
   use :
   {
    browserName: 'chromium',
