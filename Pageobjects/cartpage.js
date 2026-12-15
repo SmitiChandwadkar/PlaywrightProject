@@ -15,7 +15,12 @@ class cartpage
 
   async verifyproductdisplay(productName)
     {
-         await this.cartProducts.waitFor(); 
+         //await this.cartProducts.waitFor();
+         //Waitfor changes in the cartpage.js
+         await this.cartProducts.waitFor({
+            state: 'visible',
+            timeout: 10000
+        });
          const bool= await this.getProductLocator(productName).isVisible();
          expect(bool).toBeTruthy();
     }
